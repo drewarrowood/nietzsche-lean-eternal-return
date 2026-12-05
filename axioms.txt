@@ -1,0 +1,6 @@
+'EternalReturn.eventually_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EternalReturn.all_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EternalReturn.infinite_needed' depends on axioms: [propext, Quot.sound]
+'EternalReturn.reversible_needed' does not depend on any axioms
+'EternalReturn.proof_irrelevance_by_rfl' does not depend on any axioms
+'EternalReturn.two_div_three' does not depend on any axioms
