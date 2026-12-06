@@ -1,1 +1,2 @@
 import NietzscheLean.EternalReturn
+import NietzscheLean.Potential
